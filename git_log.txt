@@ -1,0 +1,168 @@
+commit a34d2d787ab9893238958c1ace10b4739a02002f
+Author: dumestre <djdumestre@outlook.com>
+Date:   Mon Dec 1 15:07:58 2025 -0300
+
+    agora sim
+
+ CorteIA                                            |   1 +
+ Kutmizer/.gitignore                                |  15 ++
+ Kutmizer/.idea/gradle.xml                          |   1 +
+ .../.idea/inspectionProfiles/Project_Default.xml   |  61 +++++
+ Kutmizer/.idea/misc.xml                            |   3 +-
+ Kutmizer/app/.gitignore                            |   1 +
+ Kutmizer/app/build.gradle.kts                      |  62 +++++
+ Kutmizer/app/proguard-rules.pro                    |  21 ++
+ .../com/daime/kutmizer/ExampleInstrumentedTest.kt  |  24 ++
+ Kutmizer/app/src/main/AndroidManifest.xml          |  27 ++
+ .../main/java/com/daime/kutmizer/MainActivity.kt   |  29 +++
+ .../java/com/daime/kutmizer/telas/TelaMaterial.kt  | 273 +++++++++++++++++++++
+ .../main/java/com/daime/kutmizer/ui/theme/Color.kt |  15 ++
+ .../main/java/com/daime/kutmizer/ui/theme/Theme.kt |  58 +++++
+ .../main/java/com/daime/kutmizer/ui/theme/Type.kt  |  34 +++
+ .../main/res/drawable/ic_launcher_background.xml   | 170 +++++++++++++
+ .../main/res/drawable/ic_launcher_foreground.xml   |  30 +++
+ .../src/main/res/mipmap-anydpi-v26/ic_launcher.xml |   6 +
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |   6 +
+ .../app/src/main/res/mipmap-hdpi/ic_launcher.webp  | Bin 0 -> 1404 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_round.webp    | Bin 0 -> 2898 bytes
+ .../app/src/main/res/mipmap-mdpi/ic_launcher.webp  | Bin 0 -> 982 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_round.webp    | Bin 0 -> 1772 bytes
+ .../app/src/main/res/mipmap-xhdpi/ic_launcher.webp | Bin 0 -> 1900 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.webp   | Bin 0 -> 3918 bytes
+ .../src/main/res/mipmap-xxhdpi/ic_launcher.webp    | Bin 0 -> 2884 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp  | Bin 0 -> 5914 bytes
+ .../src/main/res/mipmap-xxxhdpi/ic_launcher.webp   | Bin 0 -> 3844 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
+ Kutmizer/app/src/main/res/values/colors.xml        |  10 +
+ Kutmizer/app/src/main/res/values/strings.xml       |   3 +
+ Kutmizer/app/src/main/res/values/themes.xml        |   5 +
+ Kutmizer/app/src/main/res/xml/backup_rules.xml     |  13 +
+ .../app/src/main/res/xml/data_extraction_rules.xml |  19 ++
+ .../java/com/daime/kutmizer/ExampleUnitTest.kt     |  17 ++
+ Kutmizer/build.gradle.kts                          |   6 +
+ Kutmizer/gradle.properties                         |  23 ++
+ Kutmizer/gradle/libs.versions.toml                 |  35 +++
+ Kutmizer/gradle/wrapper/gradle-wrapper.jar         | Bin 0 -> 45457 bytes
+ Kutmizer/gradle/wrapper/gradle-wrapper.properties  |   9 +
+ Kutmizer/gradlew                                   | 251 +++++++++++++++++++
+ Kutmizer/gradlew.bat                               |  94 +++++++
+ Kutmizer/settings.gradle.kts                       |  23 ++
+ OM                                                 |   1 +
+ PainelOM                                           |   1 +
+ Petris/.agent/plan.md                              |  66 ++---
+ Petris/.idea/.gitignore                            |   3 +
+ Petris/.idea/AndroidProjectSystem.xml              |   6 +
+ Petris/.idea/compiler.xml                          |   6 +
+ Petris/.idea/deploymentTargetSelector.xml          |  10 +
+ Petris/.idea/gradle.xml                            |  19 ++
+ Petris/.idea/misc.xml                              |   4 +
+ Petris/.idea/runConfigurations.xml                 |  17 ++
+ Petris/.idea/vcs.xml                               |   6 +
+ .../src/main/java/com/daime/petris/MainActivity.kt |  37 +--
+ .../main/java/com/daime/petris/game/GameScreen.kt  | 154 ++++++++----
+ .../java/com/daime/petris/game/GameViewModel.kt    |  20 +-
+ .../main/java/com/daime/petris/game/Tetromino.kt   |  11 +-
+ Politicas OM                                       |   1 +
+ PoliticasCorteFacil/app_icon.svg                   | 111 +++++++++
+ PoliticasCorteFacil/index.html                     | 210 ++++++++++++++++
+ PoliticasCorteFacil/logo.png                       | Bin 0 -> 16440 bytes
+ 62 files changed, 1912 insertions(+), 116 deletions(-)
+
+commit c3386e12cfa9cb1a7d31ba05b23d6ce3227524f1
+Merge: 8509739 08d1107
+Author: dumestre <djdumestre@outlook.com>
+Date:   Mon Dec 1 15:05:49 2025 -0300
+
+    Merge branch 'master' of https://github.com/dumestre/PainelOM
+
+commit 850973977d4aee6303387eedb5a8d53384452e26
+Author: dumestre <djdumestre@outlook.com>
+Date:   Mon Dec 1 14:58:49 2025 -0300
+
+    1.0
+
+ Kutmizer/.idea/.gitignore                          |   3 +
+ Kutmizer/.idea/AndroidProjectSystem.xml            |   6 +
+ Kutmizer/.idea/compiler.xml                        |   6 +
+ Kutmizer/.idea/copilot.data.migration.agent.xml    |   6 +
+ Kutmizer/.idea/copilot.data.migration.ask.xml      |   6 +
+ .../.idea/copilot.data.migration.ask2agent.xml     |   6 +
+ Kutmizer/.idea/copilot.data.migration.edit.xml     |   6 +
+ Kutmizer/.idea/deploymentTargetSelector.xml        |  10 +
+ Kutmizer/.idea/gradle.xml                          |  18 ++
+ Kutmizer/.idea/misc.xml                            |   5 +
+ Kutmizer/.idea/runConfigurations.xml               |  17 ++
+ Kutmizer/.idea/vcs.xml                             |   6 +
+ .../java/com/daime/kutmizer/componentes/Topo.kt    |   2 +
+ .../java/com/daime/kutmizer/telas/TelaMaterial.kt  |   2 +
+ .../java/com/daime/kutmizer/telas/TelaPecas.kt     |   2 +
+ .../com/daime/kutmizer/telas/TelaResultados.kt     |   2 +
+ Kutmizer/app/src/main/res/drawable/seta.xml        |  13 ++
+ Petris/.agent/.aiexclude                           |   1 +
+ Petris/.agent/plan.md                              |  61 +++++
+ Petris/.gitignore                                  |  15 ++
+ Petris/app/.gitignore                              |   1 +
+ Petris/app/build.gradle.kts                        |  96 ++++++++
+ Petris/app/proguard-rules.pro                      |  21 ++
+ .../com/daime/petris/ExampleInstrumentedTest.kt    |  24 ++
+ Petris/app/src/main/AndroidManifest.xml            |  29 +++
+ .../src/main/java/com/daime/petris/MainActivity.kt |  47 ++++
+ .../main/java/com/daime/petris/game/GameBoard.kt   |  55 +++++
+ .../main/java/com/daime/petris/game/GameScreen.kt  |  88 ++++++++
+ .../java/com/daime/petris/game/GameViewModel.kt    |  76 +++++++
+ .../main/java/com/daime/petris/game/Tetromino.kt   | 145 ++++++++++++
+ .../main/java/com/daime/petris/ui/theme/Color.kt   |  11 +
+ .../main/java/com/daime/petris/ui/theme/Theme.kt   |  58 +++++
+ .../main/java/com/daime/petris/ui/theme/Type.kt    |  34 +++
+ .../main/res/drawable/ic_launcher_background.xml   | 170 ++++++++++++++
+ .../main/res/drawable/ic_launcher_foreground.xml   |  30 +++
+ Petris/app/src/main/res/drawable/placeholder.png   | Bin 0 -> 4683 bytes
+ .../src/main/res/mipmap-anydpi-v26/ic_launcher.xml |   6 +
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |   6 +
+ .../app/src/main/res/mipmap-hdpi/ic_launcher.webp  | Bin 0 -> 1404 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_round.webp    | Bin 0 -> 2898 bytes
+ .../app/src/main/res/mipmap-mdpi/ic_launcher.webp  | Bin 0 -> 982 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_round.webp    | Bin 0 -> 1772 bytes
+ .../app/src/main/res/mipmap-xhdpi/ic_launcher.webp | Bin 0 -> 1900 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.webp   | Bin 0 -> 3918 bytes
+ .../src/main/res/mipmap-xxhdpi/ic_launcher.webp    | Bin 0 -> 2884 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp  | Bin 0 -> 5914 bytes
+ .../src/main/res/mipmap-xxxhdpi/ic_launcher.webp   | Bin 0 -> 3844 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
+ Petris/app/src/main/res/values/colors.xml          |  10 +
+ Petris/app/src/main/res/values/strings.xml         |   3 +
+ Petris/app/src/main/res/values/themes.xml          |   4 +
+ Petris/app/src/main/res/xml/backup_rules.xml       |  13 ++
+ .../app/src/main/res/xml/data_extraction_rules.xml |  19 ++
+ .../test/java/com/daime/petris/ExampleUnitTest.kt  |  17 ++
+ Petris/build.gradle.kts                            |   8 +
+ Petris/gradle.properties                           |  23 ++
+ Petris/gradle/libs.versions.toml                   | 100 ++++++++
+ Petris/gradle/wrapper/gradle-wrapper.jar           | Bin 0 -> 45457 bytes
+ Petris/gradle/wrapper/gradle-wrapper.properties    |   9 +
+ Petris/gradlew                                     | 251 +++++++++++++++++++++
+ Petris/gradlew.bat                                 |  94 ++++++++
+ Petris/settings.gradle.kts                         |  23 ++
+ 62 files changed, 1664 insertions(+)
+
+commit 08d11079c88b98f5ed086e46e12dacc185c5cd52
+Author: dumestre <djdumestre@outlook.com>
+Date:   Tue Nov 25 00:52:46 2025 -0300
+
+    1.1
+
+ app/build.gradle.kts                               |   2 +-
+ .../java/com/daime/painelom/FirebaseRepository.kt  |   8 ++
+ app/src/main/java/com/daime/painelom/TelaHome.kt   | 141 +++++++++++++++------
+ 3 files changed, 113 insertions(+), 38 deletions(-)
+
+commit 4358989ff2e958b00315efc398b6e5f1dd9e7654
+Author: dumestre <djdumestre@outlook.com>
+Date:   Tue Nov 25 00:35:28 2025 -0300
+
+    1.0
+
+ .idea/codeStyles/Project.xml                       | 123 +++++++++++++++++++++
+ .idea/codeStyles/codeStyleConfig.xml               |   5 +
+ .../main/java/com/daime/painelom/UserListScreen.kt | 105 ++++++++++++------
+ 3 files changed, 197 insertions(+), 36 deletions(-)
